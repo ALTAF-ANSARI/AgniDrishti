@@ -1,0 +1,41 @@
+# AgniDrishti Root Git Ignore
+# Ignore environment secrets
+**/.env
+**/.env*.local
+**/.env.development
+**/.env.test
+**/.env.production
+!**/.env.example
+
+# Dependencies
+**/node_modules/
+**/.pnp
+.pnp.*
+
+# Next.js Build Outputs
+**/.next/
+**/out/
+**/build/
+
+# Scratch & Temporary
+**/scratch/
+scratch/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Coverage, Local DB & IDE Configs
+coverage/
+*.db
+*.sqlite
+*.sqlite3
+.vscode/
+.idea/
+
+# System Files
+.DS_Store
+Thumbs.db
+*.pem
