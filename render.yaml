@@ -12,7 +12,9 @@ services:
     autoDeploy: true
     envVars:
       - key: DATABASE_URL
-        sync: false
+        fromDatabase:
+          name: agnidrishti-postgres
+          property: connectionString
       - key: FIRMS_MAP_KEY
         sync: false
       - key: FIRMS_SOURCE
