@@ -322,7 +322,7 @@ export default function LeafletMapInner({
 
       {/* Empty State Overlay */}
       {observations && observations.length === 0 && (
-        <div className="absolute inset-0 z-[999] bg-white/85 backdrop-blur-xs flex flex-col items-center justify-center p-6 text-center">
+        <div className="absolute inset-0 z-[999] bg-white/40 flex flex-col items-center justify-center p-6 text-center pointer-events-none">
           <div className="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center mb-2">
             <span className="text-amber-700 font-bold text-lg">!</span>
           </div>
