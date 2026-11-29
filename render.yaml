@@ -7,12 +7,14 @@ services:
     branch: main
     rootDir: app
     buildCommand: npm install && DATABASE_URL=postgresql://build:build@localhost:5432/build npx prisma generate && DATABASE_URL=postgresql://build:build@localhost:5432/build npm run build
-    startCommand: npx prisma migrate deploy && npm start
+    startCommand: npx prisma migrate resolve --rolled-back 20261127000000_init || true && npx prisma migrate deploy && npm start
     healthCheckPath: /api/health/database
     autoDeploy: true
     envVars:
       - key: DATABASE_URL
-        sync: false
+        fromDatabase:
+          name: agnidrishti-postgres
+          property: connectionString
       - key: FIRMS_MAP_KEY
         sync: false
       - key: FIRMS_SOURCE
