@@ -13,7 +13,7 @@ services:
     envVars:
       - key: DATABASE_URL
         fromDatabase:
-          name: agnidrishti-db
+          name: agnidrishti-postgres
           property: connectionString
       - key: FIRMS_MAP_KEY
         sync: false
@@ -27,8 +27,8 @@ services:
         generateValue: true
 
 databases:
-  - name: agnidrishti-db
+  - name: agnidrishti-postgres
     plan: free
     region: singapore
-    databaseName: agnidrishti
-    user: agnidrishti_user
+    databaseName: agnidrishti_postgres
+    user: agnidrishti_postgres_user
