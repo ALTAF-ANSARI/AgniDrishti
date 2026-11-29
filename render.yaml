@@ -25,3 +25,10 @@ services:
         value: "1"
       - key: CRON_SECRET
         generateValue: true
+
+databases:
+  - name: agnidrishti-postgres
+    plan: free
+    region: singapore
+    databaseName: agnidrishti_postgres
+    user: agnidrishti_postgres_user
