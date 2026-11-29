@@ -204,11 +204,25 @@ export default function LeafletMapInner({
 
     mapInstanceRef.current = map;
 
-    // OpenStreetMap standard tile layer for institutional cartographic clarity
-    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    // Primary basemap (Carto) with OSM fallback if tiles fail to load.
+    const primaryTiles = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
       maxZoom: 19,
-      attribution: '&copy; OpenStreetMap contributors | NASA FIRMS VIIRS Active Fire',
-    }).addTo(map);
+      subdomains: 'abcd',
+      attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
+    });
+    const fallbackTiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; OpenStreetMap contributors',
+    });
+    let fallbackActivated = false;
+    primaryTiles.on('tileerror', () => {
+      if (!fallbackActivated) {
+        fallbackActivated = true;
+        map.removeLayer(primaryTiles);
+        fallbackTiles.addTo(map);
+      }
+    });
+    primaryTiles.addTo(map);
 
     // Markers layer group
     const markersLayer = L.layerGroup().addTo(map);
@@ -322,7 +336,7 @@ export default function LeafletMapInner({
 
       {/* Empty State Overlay */}
       {observations && observations.length === 0 && (
-        <div className="absolute inset-0 z-[999] bg-white/40 flex flex-col items-center justify-center p-6 text-center pointer-events-none">
+        <div className="absolute inset-0 z-[999] bg-white/15 flex flex-col items-center justify-center p-6 text-center pointer-events-none">
           <div className="w-10 h-10 rounded-full bg-amber-100 flex items-center justify-center mb-2">
             <span className="text-amber-700 font-bold text-lg">!</span>
           </div>
