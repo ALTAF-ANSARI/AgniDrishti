@@ -1,0 +1,58 @@
+<svg viewBox="0 0 1000 260" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#07558A" />
+      <stop offset="100%" stop-color="#082D4D" />
+    </linearGradient>
+    <linearGradient id="cardEmerald" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#16845B" />
+      <stop offset="100%" stop-color="#0E5A3E" />
+    </linearGradient>
+    <linearGradient id="cardAmber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#B42318" />
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="260" rx="16" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2" />
+
+  <!-- Box 1: NASA FIRMS -->
+  <rect x="30" y="55" width="200" height="150" rx="12" fill="url(#cardAmber)" />
+  <text x="130" y="102" text-anchor="middle" fill="#FEF3C7" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">ORBITAL DATA SOURCE</text>
+  <text x="130" y="132" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="900">NASA FIRMS</text>
+  <text x="130" y="158" text-anchor="middle" fill="#FFEDD5" font-family="Consolas, monospace" font-size="12">VIIRS_NOAA20_NRT</text>
+  <text x="130" y="178" text-anchor="middle" fill="#FFEDD5" font-family="Consolas, monospace" font-size="11">375m Thermal CSV</text>
+
+  <!-- Arrow 1 -->
+  <line x1="236" y1="130" x2="282" y2="130" stroke="#07558A" stroke-width="3" />
+  <polygon points="282,123 295,130 282,137" fill="#07558A" />
+
+  <!-- Box 2: Next.js API -->
+  <rect x="298" y="55" width="210" height="150" rx="12" fill="url(#cardBlue)" />
+  <text x="403" y="102" text-anchor="middle" fill="#F4C542" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">SERVERLESS BACKEND</text>
+  <text x="403" y="132" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="900">Next.js 16 API</text>
+  <text x="403" y="158" text-anchor="middle" fill="#C5D8E8" font-family="Consolas, monospace" font-size="12">SHA-256 Fingerprint</text>
+  <text x="403" y="178" text-anchor="middle" fill="#C5D8E8" font-family="Consolas, monospace" font-size="11">CRON_SECRET Guard</text>
+
+  <!-- Arrow 2 -->
+  <line x1="514" y1="130" x2="560" y2="130" stroke="#16845B" stroke-width="3" />
+  <polygon points="560,123 573,130 560,137" fill="#16845B" />
+
+  <!-- Box 3: PostgreSQL + Prisma -->
+  <rect x="576" y="55" width="190" height="150" rx="12" fill="url(#cardEmerald)" />
+  <text x="671" y="102" text-anchor="middle" fill="#A7F3D0" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">RELATIONAL STORE</text>
+  <text x="671" y="132" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="900">PostgreSQL 18</text>
+  <text x="671" y="158" text-anchor="middle" fill="#D1FAE5" font-family="Consolas, monospace" font-size="12">Prisma 7 + pg Pool</text>
+  <text x="671" y="178" text-anchor="middle" fill="#D1FAE5" font-family="Consolas, monospace" font-size="11">86 Live | 6 Demo</text>
+
+  <!-- Arrow 3 -->
+  <line x1="772" y1="130" x2="818" y2="130" stroke="#082D4D" stroke-width="3" />
+  <polygon points="818,123 831,130 818,137" fill="#082D4D" />
+
+  <!-- Box 4: Portal UI -->
+  <rect x="834" y="55" width="136" height="150" rx="12" fill="#061443" stroke="#F4C542" stroke-width="2" />
+  <text x="902" y="102" text-anchor="middle" fill="#F4C542" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">PORTAL UI</text>
+  <text x="902" y="132" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="900">React 19</text>
+  <text x="902" y="158" text-anchor="middle" fill="#C5D8E8" font-family="Consolas, monospace" font-size="11">Leaflet + OSM</text>
+  <text x="902" y="178" text-anchor="middle" fill="#C5D8E8" font-family="Consolas, monospace" font-size="11">Recharts 3</text>
+</svg>
