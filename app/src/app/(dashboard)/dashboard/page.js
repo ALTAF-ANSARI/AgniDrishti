@@ -181,55 +181,76 @@ export default async function DashboardPage() {
 
   return (
     <div className="space-y-8" id="overview">
-      {/* 1. Full-Width Hero Section (Inspired by ISRO Portal Visual Architecture) */}
-      <div className="relative overflow-hidden rounded-xl bg-gradient-to-r from-[#082D4D] via-[#07558A] to-[#061443] text-white p-6 sm:p-10 shadow-lg border border-[#0A3D63]">
-        {/* Subtle Orbital Background Graphics */}
-        <div className="absolute right-0 top-0 bottom-0 w-1/3 opacity-10 pointer-events-none flex items-center justify-center">
-          <Satellite className="w-80 h-80 text-white" />
+      {/* 0. Full-Bleed Featured Institutional Video + Hero Stack (matching heights) */}
+      <div className="relative w-screen left-1/2 -translate-x-1/2 -mt-6 px-3 sm:px-4 pt-3 space-y-3">
+        <div className="relative w-full overflow-hidden rounded-xl bg-[#061443] shadow-lg border border-[#0A3D63]">
+          <video
+            src="/videos/2611-865412751_medium.mp4"
+            className="w-full h-[220px] sm:h-[260px] lg:h-[280px] object-cover block pointer-events-none"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="auto"
+          />
+          <div className="pointer-events-none absolute top-3 left-3 sm:top-4 sm:left-4 inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#061443]/80 backdrop-blur-xs border border-[#F4C542]/40 text-[11px] text-[#F4C542] shadow-sm">
+            <span className="w-2 h-2 rounded-full bg-[#16845B] animate-pulse" />
+            <span className="font-bold tracking-wide uppercase">AgniDrishti • Satellite Surveillance Showcase</span>
+          </div>
         </div>
 
-        <div className="relative z-10 max-w-3xl space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#061443]/70 border border-[#F4C542]/40 text-xs text-[#F4C542]">
-            <span className="w-2 h-2 rounded-full bg-[#16845B] animate-pulse" />
-            <span className="font-bold">SATELLITE MONITORING PORTAL</span>
-            <span>•</span>
-            <span className="text-[#EAF2F8]">Punjab Jurisdiction (29.5°N - 32.5°N)</span>
-          </div>
+        {/* 1. Full-Width Hero Section (Matched Height Directly Below Video) */}
+        <div className="relative w-full overflow-hidden rounded-xl bg-gradient-to-r from-[#082D4D] via-[#07558A] to-[#061443] text-white min-h-[220px] sm:min-h-[260px] lg:h-[280px] flex items-center py-4 sm:py-5 shadow-lg border border-[#0A3D63]">
+          <div className="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 relative">
+            {/* Subtle Orbital Background Graphics */}
+            <div className="hidden md:flex absolute right-8 top-1/2 -translate-y-1/2 opacity-10 pointer-events-none items-center justify-center">
+              <Satellite className="w-52 h-52 text-white" />
+            </div>
 
-          <h2 className="text-2xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-            MONITORING PUNJAB.<br />
-            <span className="text-[#F4C542]">PROTECTING OUR ENVIRONMENT.</span>
-          </h2>
+            <div className="relative z-10 max-w-3xl space-y-2 sm:space-y-2.5">
+              <div className="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-[#061443]/70 border border-[#F4C542]/40 text-[11px] text-[#F4C542]">
+                <span className="w-2 h-2 rounded-full bg-[#16845B] animate-pulse" />
+                <span className="font-bold">SATELLITE MONITORING PORTAL</span>
+                <span>•</span>
+                <span className="text-[#EAF2F8]">Punjab Jurisdiction (29.5°N - 32.5°N)</span>
+              </div>
 
-          <p className="text-sm sm:text-base text-[#C5D8E8] leading-relaxed">
-            Satellite-Based Environmental Monitoring & Incident Management. Geospatial intelligence and coordinated district-level action against suspected agricultural crop residue burning across all 23 districts of Punjab.
-          </p>
+              <h2 className="text-xl sm:text-3xl font-extrabold tracking-tight leading-snug">
+                MONITORING PUNJAB.<br />
+                <span className="text-[#F4C542]">PROTECTING OUR ENVIRONMENT.</span>
+              </h2>
 
-          {/* Action CTAs */}
-          <div className="flex items-center flex-wrap gap-3 pt-2">
-            <Link
-              href="/map"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-md bg-[#F4C542] hover:bg-[#E5B532] text-[#082D4D] text-xs font-black uppercase tracking-wider transition-all shadow-md"
-            >
-              <Compass className="w-4 h-4" />
-              <span>Launch Interactive GIS Map</span>
-            </Link>
+              <p className="text-xs sm:text-sm text-[#C5D8E8] leading-relaxed max-w-2xl">
+                Satellite-Based Environmental Monitoring & Incident Management. Geospatial intelligence and coordinated district-level action against suspected agricultural crop residue burning across all 23 districts of Punjab.
+              </p>
 
-            <Link
-              href="/observations"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-[#082D4D]/90 hover:bg-[#061443] text-white border border-[#3A7CA5] text-xs font-bold transition-all"
-            >
-              <Radio className="w-4 h-4 text-[#79E2A8]" />
-              <span>Hotspot Detections ({metrics.totalLiveObservations})</span>
-            </Link>
+              {/* Action CTAs */}
+              <div className="flex items-center flex-wrap gap-2.5 pt-1">
+                <Link
+                  href="/map"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-md bg-[#F4C542] hover:bg-[#E5B532] text-[#082D4D] text-xs font-black uppercase tracking-wider transition-all shadow-md"
+                >
+                  <Compass className="w-4 h-4" />
+                  <span>Launch Interactive GIS Map</span>
+                </Link>
 
-            <Link
-              href="/incidents"
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-md bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs font-bold transition-all"
-            >
-              <AlertTriangle className="w-4 h-4 text-[#F4C542]" />
-              <span>Incident Registry ({metrics.operationalIncidents} Ops / {metrics.demoIncidents} Demo)</span>
-            </Link>
+                <Link
+                  href="/observations"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 rounded-md bg-[#082D4D]/90 hover:bg-[#061443] text-white border border-[#3A7CA5] text-xs font-bold transition-all"
+                >
+                  <Radio className="w-4 h-4 text-[#79E2A8]" />
+                  <span>Hotspot Detections ({metrics.totalLiveObservations})</span>
+                </Link>
+
+                <Link
+                  href="/incidents"
+                  className="inline-flex items-center gap-2 px-3.5 py-2 rounded-md bg-white/10 hover:bg-white/20 text-white border border-white/20 text-xs font-bold transition-all"
+                >
+                  <AlertTriangle className="w-4 h-4 text-[#F4C542]" />
+                  <span>Incident Registry ({metrics.operationalIncidents} Ops / {metrics.demoIncidents} Demo)</span>
+                </Link>
+              </div>
+            </div>
           </div>
         </div>
       </div>
