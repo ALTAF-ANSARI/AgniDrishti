@@ -1,0 +1,22 @@
+<svg viewBox="0 0 128 128" width="128" height="128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoBg" x1="4" y1="4" x2="124" y2="124" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07558A" />
+      <stop offset="50%" stop-color="#0A649B" />
+      <stop offset="100%" stop-color="#082D4D" />
+    </linearGradient>
+    <linearGradient id="logoFlame" x1="64" y1="24" x2="64" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4C542" />
+      <stop offset="50%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#B42318" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#logoBg)" stroke="#F4C542" stroke-width="4" />
+  <ellipse cx="64" cy="64" rx="48" ry="19" stroke="#F4C542" stroke-width="2.5" stroke-dasharray="5 5" transform="rotate(-25 64 64)" opacity="0.9" />
+  <ellipse cx="64" cy="64" rx="48" ry="19" stroke="#79E2A8" stroke-width="2" stroke-dasharray="3 6" transform="rotate(35 64 64)" opacity="0.7" />
+  <circle cx="102" cy="46" r="5" fill="#F4C542" />
+  <circle cx="26" cy="82" r="4" fill="#79E2A8" />
+  <path d="M64 24C64 24 44 49 44 67C44 78.598 52.954 88 64 88C75.046 88 84 78.598 84 67C84 49 64 24 64 24Z" fill="url(#logoFlame)" />
+  <path d="M64 46C64 46 53 58.5 53 67.5C53 73.575 57.925 78.5 64 78.5C70.075 78.5 75 73.575 75 67.5C75 58.5 64 46 64 46Z" fill="#FFF7ED" />
+  <circle cx="64" cy="68" r="4.8" fill="#B42318" />
+</svg>
