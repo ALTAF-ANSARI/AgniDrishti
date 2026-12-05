@@ -54,16 +54,16 @@ export default function PortalMasthead() {
     : `DB: ${liveCount} LIVE | ${demoCount} BENCHMARK`;
 
   return (
-    <div className="bg-[#082D4D] text-white border-b-2 border-[#07558A] px-4 sm:px-8 py-4 sm:py-5">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+    <div className="bg-[#082D4D] text-white border-b-2 border-[#07558A] px-4 sm:px-8 py-2.5 sm:py-3">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-3">
         {/* Left & Center: Original Institutional Brand Insignia and Headers */}
-        <div className="flex items-center gap-4 sm:gap-6 text-center md:text-left">
+        <div className="flex items-center gap-3 sm:gap-4 text-center md:text-left">
           {/* Custom AgniDrishti Flame/Satellite Insignia (Original Design) */}
           <Link href="/dashboard" className="flex-shrink-0 group">
-            <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl bg-gradient-to-br from-[#07558A] via-[#0A649B] to-[#082D4D] border-2 border-[#F4C542]/80 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
+            <div className="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-[#07558A] via-[#0A649B] to-[#082D4D] border-2 border-[#F4C542]/80 flex items-center justify-center shadow-lg group-hover:scale-105 transition-transform">
               <svg
                 viewBox="0 0 64 64"
-                className="w-10 h-10 sm:w-11 sm:h-11"
+                className="w-8 h-8 sm:w-9 sm:h-9"
                 fill="none"
                 xmlns="http://www.w3.org/2000/svg"
               >
@@ -107,24 +107,24 @@ export default function PortalMasthead() {
               </span>
             </div>
 
-            <h1 className="text-xl sm:text-2xl md:text-3xl font-extrabold tracking-tight text-white mt-0.5">
+            <h1 className="text-lg sm:text-xl md:text-2xl font-extrabold tracking-tight text-white leading-tight">
               AGNI DRISHTI
             </h1>
 
-            <p className="text-xs sm:text-sm font-medium text-[#C5D8E8] mt-0.5">
+            <p className="text-xs font-medium text-[#C5D8E8]">
               Satellite-Based Environmental Monitoring & Incident Management
             </p>
 
-            <p className="text-[10px] sm:text-xs text-[#8BB7D8] font-medium hidden sm:block">
+            <p className="text-[10px] sm:text-[11px] text-[#8BB7D8] font-medium hidden sm:block">
               Punjab Regional Agricultural Hotspot & Thermal Anomaly Tracking
             </p>
           </div>
         </div>
 
         {/* Right: Operational Bounding Coordinates & Dynamic Telemetry */}
-        <div className="flex flex-col sm:flex-row md:flex-col items-center md:items-end gap-2 text-center md:text-right">
+        <div className="flex flex-col sm:flex-row md:flex-col items-center md:items-end gap-1.5 text-center md:text-right">
           {/* Geographical Focus Badge */}
-          <div className="flex items-center gap-1.5 px-3 py-1 bg-[#061443] rounded border border-[#1D5077] text-xs">
+          <div className="flex items-center gap-1.5 px-2.5 py-0.5 bg-[#061443] rounded border border-[#1D5077] text-xs">
             <MapPin className="w-3.5 h-3.5 text-[#F4C542]" />
             <span className="font-semibold text-white">Punjab Jurisdiction</span>
             <span className="text-[#A5C6DF] text-[11px]">(29.5°N - 32.5°N, 73.8°E - 76.9°E)</span>
