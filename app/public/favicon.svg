@@ -1,0 +1,28 @@
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bgGrad)" stroke="#F4C542" stroke-width="2.5" />
+  <ellipse cx="32" cy="32" rx="24" ry="9.5" stroke="#F4C542" stroke-width="1.6" stroke-dasharray="3 3" transform="rotate(-25 32 32)" opacity="0.9" />
+  <ellipse cx="32" cy="32" rx="24" ry="9.5" stroke="#79E2A8" stroke-width="1.2" stroke-dasharray="2 4" transform="rotate(35 32 32)" opacity="0.7" />
+  <circle cx="51" cy="23" r="2.8" fill="#F4C542" />
+  <circle cx="13" cy="41" r="2.3" fill="#79E2A8" />
+  <path
+    d="M32 12C32 12 22 24.5 22 33.5C22 39.299 26.477 44 32 44C37.523 44 42 39.299 42 33.5C42 24.5 32 12 32 12Z"
+    fill="url(#flameGrad)"
+  />
+  <path
+    d="M32 23C32 23 26.5 29.2 26.5 33.8C26.5 36.838 28.962 39.3 32 39.3C35.038 39.3 37.5 36.838 37.5 33.8C37.5 29.2 32 23 32 23Z"
+    fill="#FFF7ED"
+  />
+  <circle cx="32" cy="34" r="2.4" fill="#B42318" />
+  <defs>
+    <linearGradient id="bgGrad" x1="2" y1="2" x2="62" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07558A" />
+      <stop offset="0.5" stop-color="#0A649B" />
+      <stop offset="1" stop-color="#082D4D" />
+    </linearGradient>
+    <linearGradient id="flameGrad" x1="32" y1="12" x2="32" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F4C542" />
+      <stop offset="0.5" stop-color="#E65100" />
+      <stop offset="1" stop-color="#B71C1C" />
+    </linearGradient>
+  </defs>
+</svg>
