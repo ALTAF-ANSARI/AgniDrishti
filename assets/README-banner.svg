@@ -1,0 +1,81 @@
+<svg viewBox="0 0 1200 320" width="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#061443" />
+      <stop offset="45%" stop-color="#082D4D" />
+      <stop offset="80%" stop-color="#07558A" />
+      <stop offset="100%" stop-color="#0A3D63" />
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4C542" />
+      <stop offset="50%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#16845B" />
+    </linearGradient>
+    <linearGradient id="flameGrad" x1="150" y1="88" x2="150" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F4C542" />
+      <stop offset="50%" stop-color="#EA580C" />
+      <stop offset="100%" stop-color="#B42318" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F4C542" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#082D4D" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Main Rounded Banner Background -->
+  <rect width="1200" height="320" rx="20" fill="url(#heroBg)" />
+  <rect x="0" y="314" width="1200" height="6" rx="3" fill="url(#accentBar)" />
+
+  <!-- Subtle Orbital Grid & Glow -->
+  <circle cx="150" cy="160" r="145" fill="url(#glow)" />
+  <circle cx="1050" cy="160" r="190" stroke="#3A7CA5" stroke-width="1" stroke-dasharray="6 8" opacity="0.25" />
+  <circle cx="1050" cy="160" r="130" stroke="#F4C542" stroke-width="1" stroke-dasharray="4 6" opacity="0.2" />
+  <circle cx="1050" cy="160" r="70" stroke="#79E2A8" stroke-width="1" opacity="0.2" />
+
+  <!-- Right Side Stylized Satellite Telemetry Nodes -->
+  <circle cx="965" cy="95" r="5" fill="#F4C542" opacity="0.85" />
+  <circle cx="1115" cy="120" r="6" fill="#EA580C" opacity="0.9" />
+  <circle cx="1030" cy="235" r="4.5" fill="#79E2A8" opacity="0.85" />
+  <line x1="965" y1="95" x2="1115" y2="120" stroke="#F4C542" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.45" />
+  <line x1="1115" y1="120" x2="1030" y2="235" stroke="#79E2A8" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.45" />
+
+  <!-- Left Insignia Badge -->
+  <rect x="78" y="88" width="144" height="144" rx="28" fill="#082D4D" stroke="#F4C542" stroke-width="3" />
+  <ellipse cx="150" cy="160" rx="54" ry="21" stroke="#F4C542" stroke-width="2.2" stroke-dasharray="5 5" transform="rotate(-25 150 160)" opacity="0.9" />
+  <ellipse cx="150" cy="160" rx="54" ry="21" stroke="#79E2A8" stroke-width="1.6" stroke-dasharray="3 6" transform="rotate(35 150 160)" opacity="0.7" />
+  <circle cx="195" cy="138" r="4.5" fill="#F4C542" />
+  <circle cx="105" cy="182" r="3.8" fill="#79E2A8" />
+  <path d="M150 112C150 112 126 142 126 164C126 177.255 136.745 188 150 188C163.255 188 174 177.255 174 164C174 142 150 112 150 112Z" fill="url(#flameGrad)" />
+  <path d="M150 138C150 138 137 153 137 164C137 171.18 142.82 177 150 177C157.18 177 163 171.18 163 164C163 153 150 138 150 138Z" fill="#FFF7ED" />
+  <circle cx="150" cy="164" r="5" fill="#B42318" />
+
+  <!-- Typography -->
+  <text x="256" y="102" fill="#F4C542" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="3">
+    अग्निदृष्टि • PUNJAB SATELLITE SURVEILLANCE PORTAL
+  </text>
+  <text x="256" y="160" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="900" letter-spacing="1.5">
+    AGNI DRISHTI
+  </text>
+  <text x="256" y="198" fill="#C5D8E8" font-family="Segoe UI, Arial, sans-serif" font-size="20" font-weight="600">
+    Satellite-Based Environmental Monitoring &amp; Incident Management
+  </text>
+
+  <!-- Pill Badges Inside Banner -->
+  <rect x="256" y="224" width="238" height="32" rx="16" fill="#061443" stroke="#1D5077" stroke-width="1.5" />
+  <circle cx="276" cy="240" r="4.5" fill="#79E2A8" />
+  <text x="290" y="245" fill="#EAF2F8" font-family="Consolas, monospace" font-size="13" font-weight="700">
+    NASA FIRMS VIIRS 375m
+  </text>
+
+  <rect x="508" y="224" width="265" height="32" rx="16" fill="#061443" stroke="#F4C542" stroke-width="1.2" />
+  <circle cx="528" cy="240" r="4.5" fill="#F4C542" />
+  <text x="542" y="245" fill="#F4C542" font-family="Consolas, monospace" font-size="13" font-weight="700">
+    29.5°N–32.5°N | 73.8°E–76.9°E
+  </text>
+
+  <rect x="787" y="224" width="205" height="32" rx="16" fill="#061443" stroke="#EA580C" stroke-width="1.2" />
+  <circle cx="807" cy="240" r="4.5" fill="#EA580C" />
+  <text x="821" y="245" fill="#FED7AA" font-family="Consolas, monospace" font-size="13" font-weight="700">
+    23 PUNJAB DISTRICTS
+  </text>
+</svg>
