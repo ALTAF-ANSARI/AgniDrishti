@@ -39,7 +39,7 @@ export default function PortalUtilityBar() {
   };
 
   return (
-    <div className="bg-[#1D5077] text-[#EAF2F8] border-b border-[#0A3D63] text-xs py-1.5 px-4 sm:px-8">
+    <div className="bg-[#1D5077] text-[#EAF2F8] border-b border-[#0A3D63] text-xs py-1 px-4 sm:px-8">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center justify-between gap-2">
         {/* Left Links */}
         <div className="flex items-center flex-wrap gap-x-4 gap-y-1 text-[11px]">
