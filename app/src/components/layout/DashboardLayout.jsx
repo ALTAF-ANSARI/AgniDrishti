@@ -8,7 +8,7 @@ import PortalFooter from '@/components/portal/PortalFooter';
 
 export function DashboardLayout({ children }) {
   return (
-    <div className="min-h-screen flex flex-col bg-[#F3F6F9] text-[#152E45]">
+    <div className="min-h-screen flex flex-col bg-[#F3F6F9] text-[#152E45] overflow-x-hidden">
       {/* 1. Institutional Top Utility Bar */}
       <PortalUtilityBar />
 
