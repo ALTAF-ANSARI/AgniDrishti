@@ -204,23 +204,10 @@ export default function LeafletMapInner({
 
     mapInstanceRef.current = map;
 
-    // Primary basemap (Carto) with OSM fallback if tiles fail to load.
-    const primaryTiles = L.tileLayer('https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', {
+    // Primary OpenStreetMap basemap (no API key required)
+    const primaryTiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 19,
-      subdomains: 'abcd',
-      attribution: '&copy; OpenStreetMap contributors &copy; CARTO',
-    });
-    const fallbackTiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19,
-      attribution: '&copy; OpenStreetMap contributors',
-    });
-    let fallbackActivated = false;
-    primaryTiles.on('tileerror', () => {
-      if (!fallbackActivated) {
-        fallbackActivated = true;
-        map.removeLayer(primaryTiles);
-        fallbackTiles.addTo(map);
-      }
+      attribution: '&copy; OpenStreetMap contributors | NASA FIRMS VIIRS Active Fire',
     });
     primaryTiles.addTo(map);
 
